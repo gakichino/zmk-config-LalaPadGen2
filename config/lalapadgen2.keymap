@@ -119,8 +119,8 @@
         numbers_arrows {
             display-name = "numbers";
             bindings = <
-&kp SLASH                 &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp MINUS                                   &none                      &kp BSPC       &kp DELETE    &kp TAB    &kp MINUS
-&kp ASTERISK              &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS                                    &kp LEFT                   &kp DOWN       &kp UP_ARROW  &kp RIGHT  &kp ENTER
+&kp SLASH                 &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp MINUS                                   &none                      &kp BSPC       &kp DELETE    &kp TAB    &trans
+&kp ASTERISK              &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS                                    &kp LEFT                   &kp DOWN       &kp UP_ARROW  &kp RIGHT  &trans
 &mt2 LEFT_SHIFT NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp EQUAL                                   &kp HOME                   &kp PAGE_DOWN  &kp PAGE_UP   &kp END    &trans
 &trans                    &trans        &trans        &kp SPACE     &lt 4 DOT  &mt3 LEFT_GUI BACKSPACE  &trans  &mt2 LEFT_SHIFT LS(ENTER)  &trans         &trans        &trans     &trans
                           &trans        &trans        &trans        &trans     &trans                   &trans  &trans                     &trans         &trans        &trans
@@ -159,13 +159,13 @@
         mac_bt_shortcuts {
             display-name = "system_layer";
             bindings = <
-&sys_reset           &bootloader   &kp LS(LG(NUMBER_3))  &kp LS(LG(NUMBER_4))  &kp LS(LG(N5))                  &none                          &to 0                          &to 1                          &bootloader                    &sys_reset
-&none                &bt BT_SEL 4  &out OUT_TOG          &none                 &none                           &none                          &none                          &none                          &bt BT_CLR                     &bt BT_CLR_ALL
-&bt BT_SEL 0         &bt BT_SEL 1  &bt BT_SEL 2          &bt BT_SEL 3          &none                           &zip_dyn_scale ZDS_XY ZDS_INC  &zip_dyn_scale ZDS_XY ZDS_DEC  &zip_dyn_scale ZDS_SC ZDS_INC  &zip_dyn_scale ZDS_SC ZDS_DEC  &zip_dyn_scale ZDS_ALL ZDS_RST
-&kp LA(LG(C_POWER))  &trans        &trans                &trans                &trans          &trans  &trans  &trans                         &trans                         &trans                         &trans                         &trans
-                     &trans        &trans                &trans                &trans          &trans  &trans  &trans                         &trans                         &trans                         &trans
-&trans               &trans        &trans                                                                                                                                    &trans                         &trans                         &trans
-&trans               &trans        &trans                &trans                &trans                          &trans                         &trans                         &trans                         &trans                         &trans
+&sys_reset           &bootloader   &kp LS(LG(NUMBER_3))  &kp LS(LG(NUMBER_4))  &kp LS(LG(N5))                    &none                          &to 0                          &to 1                          &bootloader                    &sys_reset
+&none                &bt BT_SEL 4  &out OUT_TOG          &none                 &kp LEFT_CONTROL                  &none                          &none                          &none                          &bt BT_CLR                     &bt BT_CLR_ALL
+&bt BT_SEL 0         &bt BT_SEL 1  &bt BT_SEL 2          &bt BT_SEL 3          &none                             &zip_dyn_scale ZDS_XY ZDS_INC  &zip_dyn_scale ZDS_XY ZDS_DEC  &zip_dyn_scale ZDS_SC ZDS_INC  &zip_dyn_scale ZDS_SC ZDS_DEC  &zip_dyn_scale ZDS_ALL ZDS_RST
+&kp LA(LG(C_POWER))  &trans        &trans                &trans                &trans            &trans  &trans  &trans                         &trans                         &trans                         &trans                         &trans
+                     &trans        &trans                &trans                &trans            &trans  &trans  &trans                         &trans                         &trans                         &trans
+&trans               &trans        &trans                                                                                                                                      &trans                         &trans                         &trans
+&trans               &trans        &trans                &trans                &trans                            &trans                         &trans                         &trans                         &trans                         &trans
             >;
         };
 
@@ -173,7 +173,7 @@
             display-name = "system_layer";
             bindings = <
 &sys_reset    &bootloader   &kp LG(PRINTSCREEN)  &kp LG(LS(S))  &kp LG(LS(S))                  &none                          &to 0                          &to 1                          &bootloader                    &sys_reset
-&none         &bt BT_SEL 4  &out OUT_TOG         &none          &none                          &none                          &none                          &none                          &bt BT_CLR                     &bt BT_CLR_ALL
+&none         &bt BT_SEL 4  &out OUT_TOG         &none          &kp LG(H)                      &none                          &none                          &none                          &bt BT_CLR                     &bt BT_CLR_ALL
 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2         &bt BT_SEL 3   &none                          &zip_dyn_scale ZDS_XY ZDS_INC  &zip_dyn_scale ZDS_XY ZDS_DEC  &zip_dyn_scale ZDS_SC ZDS_INC  &zip_dyn_scale ZDS_SC ZDS_DEC  &zip_dyn_scale ZDS_ALL ZDS_RST
 &kp LG(L)     &trans        &trans               &trans         &trans         &trans  &trans  &trans                         &trans                         &trans                         &trans                         &trans
               &trans        &trans               &trans         &trans         &trans  &trans  &trans                         &trans                         &trans                         &trans
